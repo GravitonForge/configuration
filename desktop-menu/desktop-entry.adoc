@@ -1,0 +1,26 @@
+= Free Desktop - Desktop Entry Standardi
+
+== File Format: app.desktop
+
+* .desktop Directory Paths: [
+	/usr/share/applications/,
+	/usr/local/share/applications/,
+	~/.local/share/applications/,
+	~/Desktop
+]
+
+* Icon Directory Paths: [
+	/usr/share/icons/,
+	/usr/local/share/icons/,
+	~/.local/share/icons/,
+	/usr/share/icons/hicolor,
+	/usr/share/icons/HighContrast,
+	/usr/share/icons/locolor,
+	/usr/local/share/icons/hicolor,
+	/usr/local/share/icons/HighContrast,
+	/usr/local/share/icons/locolor,
+	~/.local/share/icons/hicolor,
+	~/.local/share/icons/HighContrast,
+	~/.local/share/icons/locolor
+]
+

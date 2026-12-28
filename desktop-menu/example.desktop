@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=My Application
+Comment=A brief description
+Exec=/usr/local/bin/myapp
+Icon=/usr/local/share/icons/myapp.png
+Terminal=false
+Categories=Utility;Development;
+
