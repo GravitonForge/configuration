@@ -1,4 +1,4 @@
-= Free Desktop - Desktop Entry Standardi
+= Free Desktop - Desktop Entry Specification
 
 == File Format: app.desktop
 
